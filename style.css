@@ -61,6 +61,10 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 /*-----------------------------------------------------------------------------*/
+body {
+    font-family: Roboto, 'Lucida Sans', Verdana, sans-serif;
+}
+
 
 .wrapper {
     height: 100vh;
@@ -80,21 +84,39 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .sidebar li {
-    font-family: Roboto, 'Lucida Sans', Verdana, sans-serif;
     display: flex;
     gap: 10px;
 }
 
-.sidebar img {
-    width: 20px;
-    height: 20px;
-    color: #fff;
+.sidebar img, .header img {
+    width: 25px;
+    height: 25px;
 }
 
 .header {
     background-color: #fff;
     grid-column: 2 / 3;
     grid-row: 1 / 2;
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 2em;
+    padding-right: 2em;
+}
+
+input {
+    border-color: #E2E8F0;
+    border-radius: 25px;
+    border-style: solid;
+    outline: none;
+    height: 35px;
+    width: 450px;
+    background-color: #E2E8F0;
 }
 
 .content {

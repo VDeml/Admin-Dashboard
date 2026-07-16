@@ -99,15 +99,17 @@ body {
     grid-row: 1 / 2;
     display: grid;
     grid-template-rows: 1fr 1fr;
-}
-
-.header-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
     padding-left: 2em;
     padding-right: 2em;
 }
+
+.header-top {
+    display: grid;
+    justify-content: space-between;
+    align-items: center;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+}
+
 
 input {
     border-color: #E2E8F0;
@@ -123,4 +125,104 @@ input {
     background-color: #E2E8F0;
     grid-column: 2 / 3;
     grid-row: 2 / 3;
+    display: grid;
+    grid-template-columns: 4fr 1fr;
+    grid-template-rows: 1fr 400px 1fr 400px;
+    padding: 30px;
+    gap: 30px;
+    justify-items: start;
+    align-items: end;
+}
+
+.cards {
+  grid-column: 1 / 2;
+  grid-row: 2 / 5;
+  display: grid;
+  grid-template-rows: repeat(auto-fit, 1fr);
+  grid-template-columns: repeat(2, minmax(350px, 1fr));
+  gap: 30px;
+  justify-self: stretch;
+  align-self: stretch;
+}
+
+.announcement-card, .trending-card {
+  justify-self: stretch;
+  align-self: stretch;
+  display: grid;
+  background-color: #fff;
+  border-radius: 25px;
+  padding: 0 1rem;
+}
+
+.announcement-card {
+  grid-template-rows: 1fr 1fr 1fr;
+}
+
+.announcement-card > * {
+  padding: 15px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.announcement-card .middle-paragraph {
+  border: solid #E2E8F0;
+  border-width: 1px 0;
+}
+
+.trending-card {
+  grid-template-rows: repeat(4, 1fr);
+  grid-template-columns: 1fr 4fr;
+  gap: 15px;
+  align-items: center;
+
+}
+
+.trending-pic {
+  border-radius: 50%;
+  background-color: aqua;
+  width: 50px;
+  height: 50px;
+  overflow: hidden;
+}
+
+.trending-pic > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+/* card styling */
+.cards .card {
+  background-color: #FFFFFF;
+  color: black;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: grid;
+  grid-template-columns: 1fr 100fr;
+}
+
+.card .left-strip {
+  background-color: #F0B429;  
+  grid-row: 1 / 4;
+  grid-column: 1 / 2;
+}
+
+.card p {
+  color: black;
+  font-weight: normal;
+  font-size: 14px;
+  grid-row: 2 / 3;
+  grid-column: 2 / 3;
+}
+
+.card .title {
+  font-size: 18px;
+  grid-row: 1 / 2;
+  grid-column: 2 / 3;
+}
+
+.card img {
+  width: 25px;
+  height: 25px;
 }

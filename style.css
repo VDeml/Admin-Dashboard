@@ -101,6 +101,8 @@ body {
     grid-template-rows: 1fr 1fr;
     padding-left: 2em;
     padding-right: 2em;
+    position: relative;
+    z-index: 1;
 }
 
 .header-top {
@@ -126,8 +128,7 @@ input {
     grid-column: 2 / 3;
     grid-row: 2 / 3;
     display: grid;
-    grid-template-columns: 4fr 1fr;
-    grid-template-rows: 1fr 400px 1fr 400px;
+    grid-template-columns: 3fr 1fr;
     padding: 30px;
     gap: 30px;
     justify-items: start;
@@ -154,14 +155,9 @@ input {
   padding: 0 1rem;
 }
 
-.announcement-card {
-  grid-template-rows: 1fr 1fr 1fr;
-}
 
 .announcement-card > * {
-  padding: 15px;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  padding: 1rem;
 }
 
 .announcement-card .middle-paragraph {
@@ -174,7 +170,10 @@ input {
   grid-template-columns: 1fr 4fr;
   gap: 15px;
   align-items: center;
+}
 
+.trending-card h6 {
+  font-size: 16px;
 }
 
 .trending-pic {
@@ -199,7 +198,8 @@ input {
   overflow: hidden;
   text-overflow: ellipsis;
   display: grid;
-  grid-template-columns: 1fr 100fr;
+  grid-template-columns: 1fr 50fr;
+  border-radius: 15px;
 }
 
 .card .left-strip {
@@ -218,11 +218,27 @@ input {
 
 .card .title {
   font-size: 18px;
+  font-weight: 600;
   grid-row: 1 / 2;
   grid-column: 2 / 3;
+  align-self: end;
+}
+
+.card .icons-strip {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+}
+
+.title, .icons-strip, .card p {
+  padding: 0px 20px;
 }
 
 .card img {
   width: 25px;
   height: 25px;
+}
+
+.card, .trending-card, .announcement-card, .header {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
 }
